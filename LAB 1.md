@@ -15,8 +15,10 @@ This artifact demonstrates the successful customization of the Okta tenant to re
 
 
 
-![Okta Admin Console](OKTA%20homepage.png)
-![Okta Groups](OKTA%20dashboard.png)
+![Okta Admin Console](Attachments/OKTA%20homepage.png)
+
+![Okta Groups](Attachments/OKTA%20dashboard.png)
+
 
 
 
