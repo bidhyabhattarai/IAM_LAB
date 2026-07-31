@@ -15,10 +15,9 @@ This artifact demonstrates the successful customization of the Okta tenant to re
 
 
 
-![[Pasted image 20260730093230.png|684]]
+![Okta Admin Console](OKTA%20homepage.png)
+![Okta Groups](OKTA%20dashboard.png)
 
-
-![[Pasted image 20260730090807.png]]
 
 
 ## <mark style="background: #ABF7F7A6;">2.  Screenshot of Groups page showing all ten groups with member counts 
@@ -35,13 +34,18 @@ This artifact demonstrates the implementation of role-based user organization th
 - Verified group membership counts.
 - Confirmed proper group structure and user allocation.
 
- 
- ![[Pasted image 20260730090912.png]]
- 
- 
- 
 
-![[Pasted image 20260730090931.png]]
+![Groups in Okta](Attachments/Groups%20in%20OKTA.png)
+
+
+
+![Users in Okta](Attachments/users.png)
+
+
+ 
+ 
+ 
+ 
 
    
 ## <mark style="background: #ABF7F7A6;">3. Screenshot of Admin Roles page showing three role assignments</mark>
@@ -57,8 +61,11 @@ This artifact demonstrates administrative delegation and implementation of least
 - Assigned three administrator roles to designated users.
 - Configured role permissions according to responsibilities.
 - Verified successful role assignments and access levels.
+
+   
+   ![Admin Roles](Attachments/Admin%20roles.png)
    <mark style="background: #ABF7F7A6;"></mark>
-   ![[Pasted image 20260730092857.png]]
+
    
 
    
@@ -81,8 +88,8 @@ This artifact demonstrates integration with Okta APIs and the ability to manage 
 
 
    
-   ## ![[Pasted image 20260730093021.png]]
 
+![Postman](Attachments/postman.png)
 
 ## <mark style="background: #ABF7F7A6;"> Architecture diagram showing Okta tenant components and relationships </mark>
 
