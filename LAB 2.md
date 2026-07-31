@@ -55,7 +55,7 @@ Enable Delegated Authentication
 
 
 
-##  <mark style="background: #FFB8EBA6;">4. Architecture diagram: DC01 -> Okta AD Agent -> Okta Cloud </mark>
+##  <mark style="background: #FFB8EBA6;">4.Architecture diagram: DC01 -> Okta AD Agent -> Okta Cloud </mark>
 
 
 ![Lab 2 Architecture](Lab2excalidraw.svg)
