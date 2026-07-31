@@ -18,8 +18,8 @@
 
 
 
+![Making AD Agent](Attachments/Making%20AD%20agent.png)
 
-![[Pasted image 20260730130253.png]]
 
 
 
@@ -36,7 +36,7 @@
 
 
 
-![[Pasted image 20260730130451.png]]
+![Imported AD](Attachments/Imported%20AD.png)
 
 
 ## <mark style="background: #FFB8EBA6;">3. Screenshot of successful delegated authentication test</mark>
@@ -50,9 +50,7 @@ In Okta:   *Directory→ Directory Integrations → Active Directory*
 
 Enable Delegated Authentication
 
-![[Pasted image 20260730131125.png]]
-
-
+![Delegated](Attachments/delegated.png)
 
 
 ##  <mark style="background: #FFB8EBA6;">4.Architecture diagram: DC01 -> Okta AD Agent -> Okta Cloud </mark>
